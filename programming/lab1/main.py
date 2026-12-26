@@ -10,4 +10,4 @@ with open("rivers.f", "rb") as f:
 
 l = sum(long for name, long, depth in data if depth < 50)
 
-print("Общая длина:", l, "км") 
+print("Общая длина:", l, "км")
