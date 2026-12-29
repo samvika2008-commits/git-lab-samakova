@@ -17,3 +17,6 @@
 - [Лабораторная 1 по программированию (pickle)](programming/lab1/README.md)
 - [Лабораторная 2 по программированию (локальные максимумы)](programming/lab2/README.md)
 - [Лабораторная 2 по информатике (визуализация данных)](informatics/lab2/README.md)
+## Пройденные курсы
+- [Курс 1](certificates/course-1.jpg)
+- [Курс 2](certificates/course-2.jpg)
