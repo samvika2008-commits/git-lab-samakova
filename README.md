@@ -20,3 +20,4 @@
 ## Пройденные курсы
 - [Курс 1](certificates/course-1.jpg)
 - [Курс 2](certificates/course-2.jpg)
+- [GitHub Pages проекта](https://samvika2008-commits.github.io/git-lab-samakova/)
